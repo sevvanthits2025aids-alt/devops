@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CloudCraft | Cloud Deployment Project</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #f5f7ff;
+            color: #20233a;
+            line-height: 1.6;
+        }
+
+        header {
+            background: #21145f;
+            color: white;
+            padding: 20px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+
+        header h1 {
+            font-size: 25px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 20px;
+        }
+
+        .hero {
+            padding: 90px 8%;
+            text-align: center;
+            background: linear-gradient(135deg, #21145f, #7046c7);
+            color: white;
+        }
+
+        .hero h2 {
+            font-size: clamp(32px, 5vw, 52px);
+            margin-bottom: 18px;
+        }
+
+        .hero p {
+            max-width: 650px;
+            margin: auto;
+            font-size: 18px;
+        }
+
+        .hero a {
+            display: inline-block;
+            margin-top: 28px;
+            padding: 13px 25px;
+            background: white;
+            color: #21145f;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        section {
+            padding: 65px 8%;
+        }
+
+        section h2 {
+            text-align: center;
+            margin-bottom: 30px;
+            font-size: 30px;
+        }
+
+        .cards {
+            display: grid;
+            grid-template-columns:
+                repeat(auto-fit, minmax(220px, 1fr));
+            gap: 22px;
+        }
+
+        .card {
+            background: white;
+            padding: 28px;
+            border-radius: 14px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.06);
+        }
+
+        .card h3 {
+            color: #7046c7;
+            margin-bottom: 12px;
+        }
+
+        .steps {
+            max-width: 750px;
+            margin: auto;
+        }
+
+        .steps p {
+            background: white;
+            margin: 12px 0;
+            padding: 18px;
+            border-radius: 10px;
+        }
+
+        footer {
+            background: #21145f;
+            color: white;
+            padding: 25px;
+            text-align: center;
+        }
+
+        @media (max-width: 600px) {
+            header {
+                gap: 12px;
+            }
+
+            nav a {
+                margin: 0 12px 0 0;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>CloudCraft</h1>
+
+    <nav>
+        <a href="#about">About</a>
+        <a href="#technology">Technology</a>
+        <a href="#process">Process</a>
+    </nav>
+</header>
+
+<main>
+
+    <section class="hero">
+        <h2>My First Website in the Cloud</h2>
+
+        <p>
+            Building, validating and deploying a website using
+            GitHub Codespaces, GitHub Actions and Render.
+        </p>
+
+        <a href="#technology">Explore the Technology</a>
+    </section>
+
+    <section id="about">
+        <h2>About This Project</h2>
+
+        <p style="max-width: 800px; margin: auto; text-align: center;">
+            CloudCraft is a beginner-friendly cloud deployment project.
+            It demonstrates how a simple HTML website can be developed
+            in a cloud environment, stored in GitHub, automatically
+            validated and published online.
+        </p>
+    </section>
+
+    <section id="technology">
+        <h2>Technologies Used</h2>
+
+        <div class="cards">
+
+            <div class="card">
+                <h3>GitHub Codespaces</h3>
+                <p>
+                    A cloud-based development environment used
+                    to create and edit the website.
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>Git and GitHub</h3>
+                <p>
+                    Used to track changes and store the
+                    website source code.
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>GitHub Actions</h3>
+                <p>
+                    Automatically checks the website whenever
+                    code is pushed.
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>Render</h3>
+                <p>
+                    Publishes the static website and provides
+                    a public URL.
+                </p>
+            </div>
+
+        </div>
+    </section>
+
+    <section id="process">
+        <h2>Our Deployment Journey</h2>
+
+        <div class="steps">
+            <p><strong>01 — Create:</strong>
+                Build the website in Codespaces.</p>
+
+            <p><strong>02 — Push:</strong>
+                Save the code in GitHub.</p>
+
+            <p><strong>03 — Validate:</strong>
+                GitHub Actions checks the HTML file.</p>
+
+            <p><strong>04 — Deploy:</strong>
+                Render publishes the website.</p>
+
+            <p><strong>05 — Update:</strong>
+                New changes are automatically deployed
+                after successful checks.</p>
+        </div>
+    </section>
+
+</main>
+
+<footer>
+    <p>CloudCraft | My First Cloud Deployment Project</p>
+</footer>
+
+</body>
+</html>
